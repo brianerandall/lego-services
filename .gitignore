@@ -1,3 +1,18 @@
+# Misc files to ignore
+app.db
+app/datafiles/colors.csv
+app/datafiles/elements.csv
+app/datafiles/inventories.csv
+app/datafiles/inventory_minifigs.csv
+app/datafiles/inventory_parts.csv
+app/datafiles/inventory_sets.csv
+app/datafiles/minifigs.csv
+app/datafiles/part_categories.csv
+app/datafiles/part_relationships.csv
+app/datafiles/parts.csv
+app/datafiles/sets.csv
+app/datafiles/themes.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
