@@ -20,3 +20,14 @@ app = FastAPI(title="Lego FastAPI Service")
 @app.get("/healthz")
 def health_check():
     return {"status": "ok"}
+
+@app.get("/colors")
+def get_colors(db: Session = Depends(get_db)):
+    return db.query(Color).all()
+
+@app.get("/colors/{color_id}")
+def get_color(color_id: int, db: Session = Depends(get_db)):
+    item = db.query(Color).filter(Color.id == color_id).first()
+    if not item:
+        raise HTTPException(status_code=404, detail="Color not found")
+    return item
