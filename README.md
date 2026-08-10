@@ -1,8 +1,14 @@
 # lego-services
 
-This is a REST API created using FastAPI,  It will allow a user to search a database for lego parts, sets and more.
+## Motivation
 
-## After pulling down the project
+This is a REST API created using FastAPI.  It will allow a user to search a database for lego parts, sets and more.  I created it as a way to support the web app I made to track the sets and pieces I've accumulated over the years.  I thought others may find it useful as well.
+
+## Quick Start
+
+1. Navigate to localhost to start sending REST requests to the service.
+
+## Usage
 
 1. Setup a virtual environment for development:
 
@@ -28,4 +34,8 @@ The application is exposed from the package entrypoint at `app.main:app`, so sta
 - `uvicorn app.main:app --reload`
 
 This means the FastAPI app object is defined in `app/main.py` and imported as the `app` module within the `app` package.
+
+## Contributing
+
+If you would like to contribute to this project, let me know!
 
